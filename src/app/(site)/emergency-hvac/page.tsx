@@ -12,7 +12,7 @@ import { CtaBand } from "@/components/CtaBand";
 
 const title = "24/7 Emergency HVAC Repair Near You: Fast Heating & AC Help";
 const description =
-  "No heat in winter or AC failure in a heat wave? Get fast 24/7 emergency HVAC repair near you. Immediate dispatch with verified, licensed local contractors.";
+  "No heat in winter or AC failure in a heat wave? Get connected with an independent, licensed local HVAC contractor. Same-day emergency service when a technician is available.";
 const path = routes.emergency();
 
 const faqs = [
