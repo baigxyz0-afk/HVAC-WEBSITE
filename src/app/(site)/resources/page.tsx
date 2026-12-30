@@ -9,7 +9,7 @@ import { CtaBand } from "@/components/CtaBand";
 
 const title = "Heating & Cooling Guides for Homeowners";
 const description =
-  "Plain-language HVAC guides: AC not cooling, frozen coils, furnace failures, heat pumps, CO alarms, filters and replacement.";
+  "Plain-language HVAC guides: AC not cooling, frozen coils, furnace failures, heat pumps, CO alarms, filters, replacement and what affects repair and installation cost.";
 const path = routes.resources();
 
 export const metadata = pageMeta({ title, description, path });
