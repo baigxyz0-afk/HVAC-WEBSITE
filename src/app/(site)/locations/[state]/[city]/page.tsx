@@ -41,15 +41,15 @@ export async function generateMetadata({ params }: P) {
     const top = servicesFor(cl).map(getService).filter(Boolean);
     const topService = top[0]?.name ?? "HVAC Repair";
     return pageMeta({
-      title: `24/7 ${topService} in ${dc.name}, ${st.abbr} | Same-Day Service & Free Quotes`,
-      description: `Need ${topService} in ${dc.name}, ${st.abbr}? Local licensed heating & AC contractors ready for ${cl.julHigh}°F summers and ${cl.janLow}°F winters. 24/7 emergency dispatch & fast quotes.`.slice(0, 158),
+      title: `24/7 ${topService} in ${dc.name}, ${st.abbr} | Local Contractors`,
+      description: `Need ${topService} in ${dc.name}, ${st.abbr}? Connect with an independent, licensed heating & AC contractor. Same-day service when a technician is available.`.slice(0, 158),
       path: routes.city(st.slug, dc.slug),
     });
   }
   const issues = c.localIssues ? c.localIssues.map((i) => i.title.toLowerCase()).slice(0, 2).join(", ") : "furnaces and AC";
   return pageMeta({
     title: `24/7 HVAC, AC & Furnace Repair in ${cityLabel(c)} | Same-Day Service`,
-    description: `Top-rated heating & AC repair in ${c.name}: fast fixes for ${issues}. Licensed local technicians, upfront pricing & 24/7 emergency dispatch. Call now!`.slice(0, 158),
+    description: `Heating & AC repair in ${c.name}: help with ${issues}. Connect with an independent, licensed local contractor; same-day service when a technician is available.`.slice(0, 158),
     path: routes.city(c.stateSlug, c.slug),
   });
 }
@@ -103,9 +103,8 @@ export default async function CityPage({ params }: P) {
         lead={<p>{c.intro}</p>}
         facts={[
           availability,
-          "Same-Day Dispatch & 24/7 Emergency Service",
-          "Licensed & Insured Local Contractors",
-          "Upfront Written Pricing Before Work Starts",
+          "Independent local contractors",
+          "Written quote before work begins",
         ]}
         aside={<LeadFormBlock defaultZip={c.zips[0]} compact id="hero-lead-form" />}
         requestHref="#hero-lead-form"
@@ -122,7 +121,7 @@ export default async function CityPage({ params }: P) {
               Emergency heating or AC breakdown in {c.name}?
             </span>
             <span className="hidden text-muted md:inline">
-              Licensed technicians on standby for same-day dispatch across {c.zips.length} ZIP codes.
+              Independent local contractors take calls across {c.zips.length} ZIP codes here. Same-day service when a technician is available.
             </span>
           </div>
           <PhoneLink
@@ -226,7 +225,7 @@ export default async function CityPage({ params }: P) {
             <div className="card p-6">
               <h3 className="font-serif text-xl font-semibold text-ink">Need Fast Service in {c.name}?</h3>
               <p className="mt-2 text-sm text-muted">
-                Connect with an independent, licensed contractor serving your ZIP code. Upfront pricing before any work begins.
+                Connect with an independent, licensed contractor serving your ZIP code. The contractor quotes before any work begins and sets their own prices.
               </p>
               <div className="mt-5 space-y-3">
                 <PhoneLink
@@ -242,13 +241,13 @@ export default async function CityPage({ params }: P) {
               </div>
               <ul className="mt-5 space-y-2 border-t border-line pt-4 text-xs text-muted">
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Same-day &amp; emergency response
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Same-day when a technician is available
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Licensed &amp; insured technicians
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Independent, licensed local contractors
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Free referral &amp; written quotes
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Written quote before work begins
                 </li>
                 <li className="flex items-center gap-2">
                   <Icon name="check" className="h-4 w-4 text-teal" /> Zero obligation to buy
