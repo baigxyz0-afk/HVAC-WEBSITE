@@ -38,14 +38,13 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
         title={`Same-Day HVAC, AC & Furnace Repair in ${label}`}
         lead={
           <p>
-            Need fast HVAC repair, seasonal tune-up, or a new system quote in {c.name}? We connect you with top-rated, licensed local heating and air conditioning contractors ready for emergency service across your area. Clear written quotes before any work begins.
+            Need fast HVAC repair, seasonal tune-up, or a new system quote in {c.name}? We connect you with an independent, licensed local heating and air conditioning contractor who serves your area. The contractor quotes in writing before any work begins and sets their own prices.
           </p>
         }
         facts={[
           availability,
-          "Same-Day Dispatch & 24/7 Emergency Service",
-          "Licensed & Insured Local Contractors",
-          "Upfront Written Quotes Before Work Begins",
+          "Independent local contractors",
+          "Written quote before work begins",
           `Serving All ${c.name} ZIP Codes (${c.zips.length} Covered)`,
         ]}
         aside={<LeadFormBlock defaultZip={c.zips[0]} compact id="hero-lead-form" />}
@@ -63,7 +62,7 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
               Heating or AC breakdown in {c.name}?
             </span>
             <span className="hidden text-muted md:inline">
-              Licensed technicians on standby for same-day dispatch across {c.zips.length} ZIP codes.
+              Independent local contractors take calls across {c.zips.length} ZIP codes here. Same-day service when a technician is available.
             </span>
           </div>
           <PhoneLink
@@ -85,7 +84,7 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
                 HVAC Services Available in {c.name}
               </h2>
               <p className="mt-2 text-muted">
-                Whether your system quit during peak seasonal temperatures or you need preventative maintenance, local technicians carry common replacement parts on their trucks for rapid repair.
+                Whether your system quit during peak seasonal temperatures or you need preventative maintenance, an independent local contractor can diagnose the problem and quote the repair before starting work.
               </p>
               <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 <Link href="/hvac-services/ac-repair/" className="card p-5 transition hover:shadow-md">
@@ -138,7 +137,7 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
                   </div>
                   <h3 className="mt-3 font-semibold text-ink">System Replacement</h3>
                   <p className="mt-1.5 text-sm text-muted">
-                    Free in-home estimates on high-efficiency Carrier, Trane, Lennox, and Goodman systems sized to your square footage.
+                    Written quotes on high-efficiency systems sized to your home with a load calculation. Contractors set their own prices and terms.
                   </p>
                   <span className="mt-3 inline-block text-xs font-semibold text-teal-deep">Learn more →</span>
                 </Link>
@@ -167,11 +166,11 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
                 <div>
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-teal-tint font-bold text-teal-deep">2</div>
                   <h3 className="mt-3 font-semibold">Local Contractor Match</h3>
-                  <p className="mt-1 text-sm text-muted">We connect you with a verified, licensed HVAC professional who serves your neighborhood.</p>
+                  <p className="mt-1 text-sm text-muted">We connect you with an independent, licensed HVAC contractor who serves your neighborhood.</p>
                 </div>
                 <div>
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-teal-tint font-bold text-teal-deep">3</div>
-                  <h3 className="mt-3 font-semibold">Upfront Quote &amp; Repair</h3>
+                  <h3 className="mt-3 font-semibold">Quote &amp; Repair</h3>
                   <p className="mt-1 text-sm text-muted">The technician diagnoses the issue and provides a clear price before starting work.</p>
                 </div>
               </div>
@@ -324,7 +323,7 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
             <div className="card p-6">
               <h3 className="font-serif text-xl font-semibold text-ink">Need Fast Service in {c.name}?</h3>
               <p className="mt-2 text-sm text-muted">
-                Connect with an independent, licensed contractor serving your ZIP code. Upfront pricing before any work begins.
+                Connect with an independent, licensed contractor serving your ZIP code. The contractor quotes before any work begins and sets their own prices.
               </p>
               <div className="mt-5 space-y-3">
                 <PhoneLink
@@ -340,13 +339,13 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
               </div>
               <ul className="mt-5 space-y-2 border-t border-line pt-4 text-xs text-muted">
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Same-day &amp; emergency response
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Same-day when a technician is available
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Licensed &amp; insured technicians
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Independent, licensed local contractors
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="check" className="h-4 w-4 text-teal" /> Free referral &amp; written quotes
+                  <Icon name="check" className="h-4 w-4 text-teal" /> Written quote before work begins
                 </li>
                 <li className="flex items-center gap-2">
                   <Icon name="check" className="h-4 w-4 text-teal" /> Zero obligation to buy
@@ -357,7 +356,7 @@ export function CityDataPage({ c, st, crumbs, guideCities }: { c: DataCity; st: 
             <div className="rounded-2xl bg-teal-tint p-5 text-sm ring-1 ring-teal/20">
               <p className="font-semibold text-teal-deep">Emergency Breakdown?</p>
               <p className="mt-1 text-ink/80">
-                Calling is always the fastest way to get a technician dispatched when your furnace quits in freezing weather or AC stops cooling in high heat.
+                Calling is the fastest way to reach a contractor when your furnace quits in freezing weather or AC stops cooling in high heat.
               </p>
             </div>
           </aside>

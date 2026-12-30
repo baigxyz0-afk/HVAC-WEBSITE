@@ -25,6 +25,9 @@ export function ServiceTemplate({ s, path, crumbs, city, local, faqs }: Props) {
   const cat = getCategory(s.category);
   const related = s.related.map(getService).filter(Boolean) as Service[];
   const guides = publishedArticles.filter((a) => a.services.includes(s.slug)).slice(0, 3);
+  const costGuide = publishedArticles
+    .filter((a) => a.slug.endsWith("-cost-factors") && a.services.includes(s.slug))
+    .sort((a, b) => Number(b.services[0] === s.slug) - Number(a.services[0] === s.slug))[0];
   const towns = city ? publishedCities.filter((c) => city.nearby.includes(c.slug)) : publishedCities.filter((c) => c.popularServices.includes(s.slug));
   // States whose guides single this service out, with the state-specific reason (national pages only).
   const focusStates = city ? [] : states.flatMap((st) => (st.focus ?? []).filter((f) => f.service === s.slug).map((f) => ({ st, why: f.why })));
@@ -61,10 +64,10 @@ export function ServiceTemplate({ s, path, crumbs, city, local, faqs }: Props) {
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-teal"></span>
             </span>
             <span className="font-semibold text-ink">
-              Need immediate {(s.shortName ?? s.name).toLowerCase()} in {place}?
+              Need {(s.shortName ?? s.name).toLowerCase()} in {place}?
             </span>
             <span className="hidden text-muted md:inline">
-              Licensed local contractors available for same-day dispatch and emergency calls.
+              Independent local contractors take calls in your area. Same-day service when a technician is available.
             </span>
           </div>
           <PhoneLink
@@ -155,6 +158,15 @@ export function ServiceTemplate({ s, path, crumbs, city, local, faqs }: Props) {
                   <li key={c}>{c}</li>
                 ))}
               </ul>
+              {costGuide && (
+                <p className="mt-4 text-muted">
+                  Planning a budget? Read our guide to{" "}
+                  <Link href={routes.guide(costGuide.slug)} className="link">
+                    {costGuide.title.charAt(0).toLowerCase() + costGuide.title.slice(1)}
+                  </Link>{" "}
+                  before you compare quotes.
+                </p>
+              )}
             </div>
 
             {s.diy && !(local && city) && (
