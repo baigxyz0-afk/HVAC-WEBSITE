@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: P) {
   const climate = st.glance?.find((g) => g.term === "Watch for")?.detail.toLowerCase();
   return pageMeta({
     title: `24/7 HVAC, AC & Heating Repair in ${st.name} | Same-Day Service`,
-    description: `Find certified heating and air conditioning contractors in ${st.name}. Expert service for ${climate ?? "local climate"}. Fast 24/7 emergency dispatch, repairs & free estimates.`.slice(0, 158),
+    description: `Connect with an independent, licensed heating and air conditioning contractor in ${st.name}. Repairs and installation, with same-day service when a technician is available.`.slice(0, 158),
     path: routes.state(st.slug),
   });
 }
