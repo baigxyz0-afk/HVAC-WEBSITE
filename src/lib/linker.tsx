@@ -17,6 +17,7 @@ const TOPICS: [RegExp, string][] = [
   [/\bmini-splits?\b|\bductless\b/i, routes.service("ductless-mini-splits")],
   [/\bmedia filters?\b|\bMERV\b|\bpollen\b/i, routes.service("air-filtration")],
   [/\bhumidifiers?\b|\bdehumidifiers?\b/i, routes.service("whole-house-humidifiers")],
+  [/\bduct cleaning\b/i, routes.service("duct-cleaning")],
   [/\bductwork\b|\bducts\b|\breturn air\b/i, routes.service("duct-sealing")],
   [/\bzoning\b/i, routes.service("zoning-systems")],
   [/\bthermostats?\b|\bC-wire\b/i, routes.service("smart-thermostats")],
