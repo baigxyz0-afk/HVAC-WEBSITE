@@ -12,7 +12,7 @@ import { CtaBand } from "@/components/CtaBand";
 
 const title = "Heating & Air Conditioning Services | 24/7 Repair & Installation";
 const description =
-  "Comprehensive residential HVAC services nationwide: fast AC repair, furnace installation, heat pump service & mini-splits. Get upfront pricing & same-day help.";
+  "Residential HVAC services nationwide: AC repair, furnace installation, heat pump service, duct cleaning & mini-splits from independent local contractors.";
 const path = routes.services();
 
 export const metadata = pageMeta({ title, description, path });
@@ -29,7 +29,7 @@ export default function ServicesHub() {
         crumbs={crumbs}
         eyebrow="HVAC services"
         title="Heating and air conditioning services"
-        lead={<p>Eight categories, 21 services, each explained with the signs, the process and what drives cost. Pick a service, or call and describe the problem.</p>}
+        lead={<p>Each service explained with the signs, the process and what drives cost. Pick a service, or call and describe the problem.</p>}
         facts={[availability, "Licensed local contractors"]}
         photo={photos.technician}
       />
