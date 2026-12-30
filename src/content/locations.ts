@@ -442,7 +442,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "furnace-installation",
     status: "PUBLISHED",
     h1: "Furnace replacement in Kansas City, Missouri",
-    seoTitle: "24/7 Furnace Replacement in Kansas City, MO | Free Quotes",
+    seoTitle: "24/7 Furnace Replacement in Kansas City, MO | Written Quotes",
     metaDescription:
       "Furnace replacement for Kansas City, Missouri homes: basement furnaces, chimney venting, liners and city mechanical permits.",
     answer:
@@ -461,7 +461,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "ac-installation",
     status: "PUBLISHED",
     h1: "AC replacement in Overland Park",
-    seoTitle: "Same-Day AC Replacement in Overland Park, KS | Free Estimates",
+    seoTitle: "AC Replacement in Overland Park, KS | Written Quotes",
     metaDescription:
       "Air conditioner replacement for Overland Park homes: right-sizing two-story homes, attic systems, hail damage and Johnson County licensing.",
     answer:
@@ -519,7 +519,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "ac-repair",
     status: "PUBLISHED",
     h1: "AC repair in Phoenix",
-    seoTitle: "24/7 AC Repair in Phoenix, AZ | Fast Same-Day Service & Free Quotes",
+    seoTitle: "24/7 AC Repair in Phoenix, AZ | Same-Day When Available",
     metaDescription:
       "Air conditioner repair in Phoenix: summer part failures, rooftop units, monsoon dust, refrigerant leaks and checking an Arizona ROC license.",
     answer:
@@ -538,7 +538,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "furnace-installation",
     status: "PUBLISHED",
     h1: "Furnace replacement in Salt Lake City",
-    seoTitle: "24/7 Furnace Replacement in Salt Lake City, UT | Free Quotes",
+    seoTitle: "24/7 Furnace Replacement in Salt Lake City, UT | Written Quotes",
     metaDescription:
       "Furnace replacement in Salt Lake City: altitude setup, venting in older Avenues and Sugar House homes, inversion-season filtration and permits.",
     answer:
@@ -557,7 +557,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "ac-installation",
     status: "PUBLISHED",
     h1: "Adding central air in Denver",
-    seoTitle: "24/7 AC Installation in Denver, CO | Free In-Home Estimates",
+    seoTitle: "24/7 AC Installation in Denver, CO | Written Quotes",
     metaDescription:
       "Central air and heat pump installation for Denver homes: replacing swamp coolers, cooling older homes, permits and rebates.",
     answer:
@@ -576,7 +576,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "ac-repair",
     status: "PUBLISHED",
     h1: "AC repair in Aurora, Colorado",
-    seoTitle: "24/7 AC Repair in Aurora, CO | Fast Same-Day Service & Upfront Pricing",
+    seoTitle: "24/7 AC Repair in Aurora, CO | Written Quotes Before Work",
     metaDescription:
       "Air conditioner repair in Aurora, Colorado: hail-damaged condensers, failed capacitors, frozen coils and upstairs heat in two-story homes.",
     answer:
@@ -634,7 +634,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "heat-pump-installation",
     status: "PUBLISHED",
     h1: "Heat pump installation in Sacramento",
-    seoTitle: "Heat Pump Installation in Sacramento, CA | Rebates & Free Quotes",
+    seoTitle: "Heat Pump Installation in Sacramento, CA | Written Quotes",
     metaDescription:
       "Heat pump installation in Sacramento: replacing gas furnaces and old AC, SMUD programs, Title 24 permits and duct testing, and sizing for valley heat.",
     answer:
@@ -672,7 +672,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "ac-installation",
     status: "PUBLISHED",
     h1: "AC replacement in Dallas",
-    seoTitle: "24/7 AC Replacement & Installation in Dallas, TX | Free Quotes",
+    seoTitle: "24/7 AC Replacement & Installation in Dallas, TX | Written Quotes",
     metaDescription:
       "Air conditioner replacement in Dallas: hail-damaged condensers and insurance, sizing for 100-degree summers, attic ducts, permits and TDLR licensing.",
     answer:

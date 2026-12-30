@@ -7,7 +7,7 @@ export const categories: Category[] = [
   { slug: "heat-pumps", name: "Heat Pumps", blurb: "Heat pump repair and installation, including cold-climate models.", icon: "heatpump" },
   { slug: "ductless", name: "Ductless Mini-Splits", blurb: "Mini-splits for additions, finished basements and hot rooms.", icon: "fan" },
   { slug: "air-quality", name: "Indoor Air Quality", blurb: "Filtration, humidifiers and dehumidifiers.", icon: "filter" },
-  { slug: "ductwork", name: "Ductwork", blurb: "Duct sealing, repair and airflow problems.", icon: "duct" },
+  { slug: "ductwork", name: "Ductwork", blurb: "Duct cleaning, sealing, repair and airflow problems.", icon: "duct" },
   { slug: "controls", name: "Thermostats & Zoning", blurb: "Smart thermostats and zoning for uneven floors.", icon: "thermostat" },
 ];
 
@@ -20,9 +20,9 @@ const core: Service[] = [
     shortName: "AC repair",
     category: "cooling",
     status: "PUBLISHED",
-    seoTitle: "24/7 AC Repair Near You | Fast Same-Day Emergency Service",
+    seoTitle: "24/7 AC Repair Near You | Emergency Service Available",
     metaDescription:
-      "Fast 24/7 AC repair near you: warm air, frozen coils, tripped breakers & strange noises. Connect with licensed local technicians for same-day cooling restoration.",
+      "AC repair near you: warm air, frozen coils, tripped breakers & strange noises. Connect with an independent, licensed local contractor. Same-day service when a technician is available.",
     h1: "Air conditioner repair",
     answer:
       "Most air conditioner failures come down to a handful of parts: the capacitor, the contactor, the condenser fan motor, a clogged condensate drain, low refrigerant from a leak, or restricted airflow. A licensed HVAC technician tests the system, names the failed part and quotes the repair before doing it.",
@@ -40,7 +40,7 @@ const core: Service[] = [
     process: [
       { title: "Diagnose", body: "The technician checks thermostat call, airflow, electrical components and refrigerant pressures to find the actual failure." },
       { title: "Quote", body: "You get the repair price before any work starts, plus an honest note if the system's age makes replacement worth comparing." },
-      { title: "Repair", body: "Common parts such as capacitors, contactors and fan motors are often on the truck." },
+      { title: "Repair", body: "Common parts such as capacitors, contactors and fan motors are often replaced on the first visit when the part is in stock." },
       { title: "Verify", body: "They confirm the temperature drop across the coil, amp draw and drain flow before leaving." },
     ],
     costFactors: [
@@ -67,7 +67,7 @@ const core: Service[] = [
       { term: "Check first", detail: "Filter, breaker, thermostat mode" },
       { term: "Refrigerant", detail: "Handled only by EPA 608-certified technicians" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "ac-installation",
@@ -75,9 +75,9 @@ const core: Service[] = [
     shortName: "AC replacement",
     category: "cooling",
     status: "PUBLISHED",
-    seoTitle: "AC Replacement & Installation Near You | Free In-Home Estimates",
+    seoTitle: "AC Replacement & Installation Near You | Manual J Sizing",
     metaDescription:
-      "Top-rated central air conditioner replacement & installation. Manual J sizing, energy-efficient SEER2 systems, transparent quotes & certified local installers.",
+      "Central air conditioner replacement & installation. Manual J sizing, energy-efficient SEER2 systems and written quotes from independent, licensed local installers.",
     h1: "Air conditioner replacement and installation",
     answer:
       "Replacing a central air conditioner means sizing it to the house with a load calculation, matching the outdoor unit to a compatible indoor coil, and flushing or replacing the refrigerant lines. Most replacements take one day and need a city mechanical permit.",
@@ -108,7 +108,7 @@ const core: Service[] = [
     faqs: [
       { q: "Should I replace my furnace at the same time?", a: "If the furnace is over 15 years old, pairing them usually saves on labor and gets a matched system. A newer furnace can stay." },
       { q: "What size air conditioner do I need?", a: "It depends on insulation, windows, orientation and ductwork, not just square footage. Ask for a Manual J load calculation." },
-      { q: "Are there rebates for a new air conditioner?", a: "Many utilities and states offer rebates on qualifying high-efficiency equipment, and federal tax credits have applied to some heat pumps. The contractor can confirm what applies at your address." },
+      { q: "Are there rebates for a new air conditioner?", a: "Some utilities and states offer rebates on qualifying high-efficiency equipment. The federal 25C tax credit ended for installations after December 31, 2025, so check current state and utility programs. The contractor can confirm what applies at your address." },
     ],
     related: ["ac-repair", "heat-pump-installation", "furnace-installation", "smart-thermostats"],
     isEmergencyCapable: false,
@@ -118,7 +118,7 @@ const core: Service[] = [
       { term: "Sizing", detail: "Manual J load calculation" },
       { term: "Consider", detail: "A heat pump in place of AC-only" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "ac-tune-up",
@@ -166,7 +166,7 @@ const core: Service[] = [
     status: "PUBLISHED",
     seoTitle: "24/7 Furnace Repair Near You | Fast Emergency Heating Service",
     metaDescription:
-      "Fast, reliable furnace repair near you: bad ignitors, flame sensors, blowers & cold-air blowing. Connect with licensed heating pros for same-day service.",
+      "Furnace repair near you: bad ignitors, flame sensors, blowers & cold-air blowing. Connect with an independent, licensed heating contractor. Same-day service when a technician is available.",
     h1: "Furnace repair",
     answer:
       "When a gas furnace won't heat, the usual causes are a dirty flame sensor, a failed hot-surface ignitor, a blocked condensate line or flue, a tripped limit switch from a clogged filter, or a failed inducer or blower motor. A technician reads the control board's error code, tests the parts and quotes the repair.",
@@ -200,7 +200,7 @@ const core: Service[] = [
       { term: "Gas smell", detail: "Leave and call the gas utility first" },
       { term: "CO", detail: "Every home with a furnace needs CO alarms" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "furnace-installation",
@@ -208,9 +208,9 @@ const core: Service[] = [
     shortName: "Furnace replacement",
     category: "heating",
     status: "PUBLISHED",
-    seoTitle: "Furnace Replacement & Installation Near You | Free Written Quotes",
+    seoTitle: "Furnace Replacement & Installation Near You | Written Quotes",
     metaDescription:
-      "Expert furnace replacement & installation near you. High-efficiency 96%+ AFUE gas furnaces, proper sizing, permit handling & competitive free estimates.",
+      "Furnace replacement & installation near you. High-efficiency 96%+ AFUE gas furnaces, proper sizing, permit handling and written quotes from independent local contractors.",
     h1: "Furnace replacement and installation",
     answer:
       "Replacing a furnace means choosing between an 80% furnace that vents through the existing chimney or flue and a 90%-plus condensing furnace that vents through PVC pipe and needs a condensate drain. Most installs take one day and need a mechanical permit.",
@@ -237,7 +237,7 @@ const core: Service[] = [
       { term: "Venting", detail: "Chimney for 80%; PVC for 90%+" },
       { term: "Permit", detail: "Required by most metro cities" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "furnace-tune-up",
@@ -282,7 +282,7 @@ const core: Service[] = [
     shortName: "Emergency repair",
     category: "heating",
     status: "PUBLISHED",
-    seoTitle: "24/7 Emergency HVAC Repair Near You | Immediate Same-Day Dispatch",
+    seoTitle: "24/7 Emergency HVAC Repair Near You | Urgent Help Available",
     metaDescription:
       "No heat in a cold snap or no AC in a heat wave? Get connected with an available licensed HVAC technician near you.",
     h1: "Emergency heating and air conditioning repair",
@@ -308,7 +308,7 @@ const core: Service[] = [
       { term: "Urgent when", detail: "Freezing temps, heat advisories, vulnerable residents" },
       { term: "Gas or CO", detail: "Leave and call the utility or 911 first" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "heat-pump-repair",
@@ -316,9 +316,9 @@ const core: Service[] = [
     shortName: "Heat pump repair",
     category: "heat-pumps",
     status: "PUBLISHED",
-    seoTitle: "24/7 Heat Pump Repair Near You | Same-Day Diagnostics & Upfront Quotes",
+    seoTitle: "24/7 Heat Pump Repair Near You | Diagnostics & Written Quotes",
     metaDescription:
-      "Expert heat pump repair near you: stuck reversing valves, iced coils, emergency aux heat lockouts & refrigerant issues. Certified technicians ready to help.",
+      "Heat pump repair near you: stuck reversing valves, iced coils, emergency aux heat lockouts & refrigerant issues. Connect with an independent, licensed local contractor.",
     h1: "Heat pump repair",
     answer:
       "A heat pump that blows cool air in winter, stays coated in ice, or leans constantly on its electric backup heat usually has a defrost control, sensor, reversing valve or refrigerant problem. A technician tests the system in both heating and cooling modes.",
@@ -343,7 +343,7 @@ const core: Service[] = [
       { term: "Normal", detail: "Light frost and brief defrost cycles" },
       { term: "Not normal", detail: "Unit encased in ice" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "heat-pump-installation",
@@ -351,15 +351,15 @@ const core: Service[] = [
     shortName: "Heat pumps",
     category: "heat-pumps",
     status: "PUBLISHED",
-    seoTitle: "Heat Pump Installation & Replacement Near You | Rebates & Free Quotes",
+    seoTitle: "Heat Pump Installation & Replacement Near You | Cold-Climate & Dual-Fuel",
     metaDescription:
-      "Upgrade to an energy-efficient heat pump. Expert installation for cold-climate and dual-fuel systems, utility rebate assistance & free local estimates.",
+      "Upgrade to an energy-efficient heat pump. Cold-climate and dual-fuel installation by independent, licensed local contractors, with written quotes before work begins.",
     h1: "Heat pump installation",
     answer:
       "A heat pump heats and cools with one outdoor unit. In warm climates a heat pump usually handles all the heating. In colder regions, many homes pair it with a gas furnace (a dual-fuel system), while cold-climate heat pumps can heat well below zero.",
     intro: [
       "When an air conditioner needs replacing, swapping in a heat pump costs somewhat more and adds efficient heating for fall and spring. With a dual-fuel setup, the gas furnace still covers the January cold snaps.",
-      "Federal tax credits have applied to qualifying heat pumps, and utilities have offered rebates. The contractor can confirm what's current for your home.",
+      "Incentive status, updated December 30, 2026: the federal 25C tax credit for heat pumps ended for installations after December 31, 2025. Some states and utilities still offer rebates or credits for qualifying equipment, and programs change often, so check current state and utility programs before you buy. The contractor can confirm what applies at your address.",
     ],
     signs: ["AC due for replacement", "All-electric home with high winter bills", "Want less gas use", "Addition or area with no ductwork (see mini-splits)"],
     process: [
@@ -367,18 +367,19 @@ const core: Service[] = [
       { title: "Install", body: "Outdoor unit, matched coil, line set, thermostat wiring and controls." },
       { title: "Commission", body: "Test heating, cooling, defrost and backup staging." },
     ],
-    costFactors: ["Standard vs. cold-climate model", "Dual-fuel controls", "Electrical upgrades", "Tax credits and rebates"],
+    costFactors: ["Standard vs. cold-climate model", "Dual-fuel controls", "Electrical upgrades", "State or utility incentives, when offered (the federal 25C credit ended for installs after December 31, 2025)"],
     faqs: [
       { q: "Do heat pumps work in cold climates?", a: "Yes. Cold-climate models keep heating well below zero, and dual-fuel systems use gas for the coldest hours. Check your state guide for how common they are where you live." },
+      { q: "Are there still tax credits or rebates for a heat pump?", a: "The federal 25C credit ended for installations after December 31, 2025. Some states and utilities still run rebate or credit programs for qualifying heat pumps, but they change often and usually have equipment and paperwork requirements. Ask the contractor what is current at your address before you sign." },
       { q: "How do I find heat pump installation near me?", a: "Tell us your ZIP code and we connect you with an independent, licensed contractor serving your area who can quote a cold-climate or dual-fuel heat pump for your home." },
     ],
     related: ["heat-pump-repair", "ac-installation", "ductless-mini-splits", "furnace-installation"],
     isEmergencyCapable: false,
     glance: [
       { term: "Best fit", detail: "Replacing an AC in a home with a gas furnace (dual-fuel)" },
-      { term: "Incentives", detail: "Federal tax credits and utility rebates, when available" },
+      { term: "Incentives", detail: "State/utility programs vary; federal 25C credit ended after Dec 31, 2025" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "ductless-mini-splits",
@@ -386,7 +387,7 @@ const core: Service[] = [
     shortName: "Mini-splits",
     category: "ductless",
     status: "PUBLISHED",
-    seoTitle: "Ductless Mini-Split Installation & Repair Near You | Free Estimates",
+    seoTitle: "Ductless Mini-Split Installation & Repair Near You",
     metaDescription:
       "Ductless mini-split installation for additions, finished basements, sunrooms, garages and hot upstairs rooms.",
     h1: "Ductless mini-split installation",
@@ -410,7 +411,7 @@ const core: Service[] = [
       { term: "Best for", detail: "Additions, bonus rooms, garages" },
       { term: "Install", detail: "Usually one day per zone" },
     ],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "air-filtration",
@@ -493,11 +494,11 @@ const core: Service[] = [
       { title: "Balance", body: "Adjust dampers and confirm airflow improved." },
     ],
     costFactors: ["Access (attic vs. basement)", "Number of runs", "Return air upgrades"],
-    faqs: [{ q: "Is duct cleaning the same as duct sealing?", a: "No. Cleaning removes debris; sealing fixes leaks. Sealing usually does more for comfort and bills." }],
-    related: ["zoning-systems", "air-filtration", "ac-repair", "ductless-mini-splits"],
+    faqs: [{ q: "Is duct cleaning the same as duct sealing?", a: "No. Duct cleaning removes debris from inside the ducts; sealing fixes leaks in the duct walls and joints. Sealing usually does more for comfort and bills. If debris, renovation dust or pests are the problem, see our duct cleaning page." }],
+    related: ["duct-cleaning", "zoning-systems", "air-filtration", "ac-repair"],
     isEmergencyCapable: false,
     glance: [{ term: "Material", detail: "Mastic or UL-181 tape, not cloth duct tape" }],
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     slug: "smart-thermostats",

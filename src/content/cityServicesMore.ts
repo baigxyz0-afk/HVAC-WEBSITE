@@ -18,7 +18,7 @@ const cs = (
 
 export const cityServicesMore: CityService[] = [
   // Kansas City metro.
-  cs("independence", "heat-pump-installation", "Heat pump installation in Independence", "Heat Pump Installation in Independence, MO | Free Quotes",
+  cs("independence", "heat-pump-installation", "Heat pump installation in Independence", "Heat Pump Installation in Independence, MO | Written Quotes",
     "Heat pumps for Independence homes: replacing aging 1990s AC, dual-fuel with gas furnaces, crawlspace ducts and Independence Power & Light programs.",
     "Many Independence homes are replacing 1990s air conditioners, and swapping in a heat pump adds efficient heating for spring and fall. Paired with the existing gas furnace as a dual-fuel system, it handles most of the year while the furnace covers deep cold.",
     [
@@ -115,7 +115,7 @@ export const cityServicesMore: CityService[] = [
       "Owners often set summer temperatures around 85°F. Manufactured homes and packaged heat pump units in east Mesa may need thermostats that support heat pump staging, and some older units need a common wire added for a smart thermostat to work reliably.",
     ],
     [{ q: "What should I set my Mesa thermostat to while away for the summer?", a: "Many owners use around 85°F with a connected thermostat that alerts them if cooling fails." }]),
-  cs("fort-collins", "heat-pump-installation", "Heat pump installation in Fort Collins", "Heat Pump Installation in Fort Collins, CO | Free Quotes",
+  cs("fort-collins", "heat-pump-installation", "Heat pump installation in Fort Collins", "Heat Pump Installation in Fort Collins, CO | Written Quotes",
     "Heat pumps for Fort Collins homes: adding cooling to Old Town houses, city utility programs, cold-climate models and dry winter air.",
     "Fort Collins homeowners are increasingly choosing heat pumps when they add cooling or replace a furnace. The city-owned electric utility has run efficiency and heat pump programs, and cold-climate models can handle most Front Range winters.",
     [
@@ -188,7 +188,7 @@ export const cityServicesMore: CityService[] = [
       "Many older boilers vent through masonry chimneys, so a repair visit should include a draft and carbon monoxide check. If any unit smells gas, everyone should leave the building and call PSE&G or 911 before calling for repairs.",
     ],
     [{ q: "Why are some radiators cold in my Newark house?", a: "Common causes are trapped air, low water pressure or a failed zone valve or pump. A technician can find which." }]),
-  cs("hartford", "heat-pump-installation", "Heat pump installation in Hartford", "Heat Pump Installation in Hartford, CT | Free Quotes",
+  cs("hartford", "heat-pump-installation", "Heat pump installation in Hartford", "Heat Pump Installation in Hartford, CT | Written Quotes",
     "Heat pumps for Hartford homes: replacing oil heat in multifamily houses, adding cooling, keeping boilers as backup and Connecticut incentives.",
     "Many Hartford homes and multifamily houses still heat with oil. Cold-climate heat pumps let owners cut oil use and add air conditioning at the same time, often keeping the existing boiler as backup for the coldest days.",
     [
@@ -196,7 +196,7 @@ export const cityServicesMore: CityService[] = [
       "Connecticut has offered efficiency incentives for heat pumps, and contractors must hold the appropriate state license. Before removing an oil system entirely, many owners run the heat pump through one winter with the boiler as backup to see how the building performs.",
     ],
     [{ q: "Should I keep my oil boiler after adding heat pumps in Hartford?", a: "Many owners keep it as backup at first, especially for the coldest weeks." }]),
-  cs("portland", "heat-pump-installation", "Heat pump installation in Portland", "Heat Pump Installation in Portland, OR | Free Quotes",
+  cs("portland", "heat-pump-installation", "Heat pump installation in Portland", "Heat Pump Installation in Portland, OR | Written Quotes",
     "Heat pumps for Portland homes: adding cooling after heat waves, replacing gas, oil or baseboard heat, oil tank decommissioning and permits.",
     "After record heat waves, many Portland homeowners are adding cooling for the first time, and a heat pump does that while also replacing an older furnace or baseboard heat. Portland's mild winters suit heat pumps well.",
     [
@@ -236,7 +236,7 @@ export const cityServicesMore: CityService[] = [
       "Because building steam heat is controlled centrally, mini-splits operating as heat pumps also give apartment owners some independent control in spring and fall. Larger buildings working toward Local Law 97 emissions limits may favor heat pump upgrades.",
     ],
     [{ q: "What approvals do I need for a mini-split in a Manhattan co-op?", a: "Usually a board alteration application, licensed contractors and an approved outdoor unit location." }]),
-  cs("brooklyn", "heat-pump-installation", "Heat pumps for Brooklyn brownstones", "Heat Pump Installation in Brooklyn, NY | Free Quotes",
+  cs("brooklyn", "heat-pump-installation", "Heat pumps for Brooklyn brownstones", "Heat Pump Installation in Brooklyn, NY | Written Quotes",
     "Heat pumps for Brooklyn brownstones and row houses: adding cooling, reducing boiler use, multi-zone systems and landmark district placement.",
     "Brooklyn brownstone owners often add multi-zone heat pumps to cool every floor and to heat efficiently in spring and fall, reducing how much they rely on an aging gas boiler.",
     [
@@ -415,7 +415,7 @@ export const cityServicesMore: CityService[] = [
     ],
     [{ q: "My Little Rock heat pump is covered in ice. What should I do?", a: "Don't chip at it. Switch to emergency heat if needed and call if it doesn't clear after the storm." }]),
   // California and the West.
-  cs("san-diego", "heat-pump-installation", "Heat pump installation in San Diego", "Heat Pump Installation in San Diego, CA | Free Quotes",
+  cs("san-diego", "heat-pump-installation", "Heat pump installation in San Diego", "Heat Pump Installation in San Diego, CA | Written Quotes",
     "Heat pumps for San Diego homes: adding cooling to coastal homes, replacing wall furnaces, inland sizing, Title 24 permits and SDG&E.",
     "Heat pumps are a natural fit for San Diego, where winters are mild and many homes need cooling only during heat waves and Santa Ana conditions. They add air conditioning to homes without it and replace old wall furnaces with efficient heating.",
     [
@@ -423,7 +423,7 @@ export const cityServicesMore: CityService[] = [
       "Coastal and inland homes need very different capacities, so a load calculation matters more than usual. California's Title 24 typically requires a permit and duct testing, and SDG&E supplies both electricity and gas, which affects operating-cost comparisons.",
     ],
     [{ q: "Is a heat pump enough to heat a San Diego home?", a: "Yes, for nearly all homes. San Diego's mild winters are well within a heat pump's range." }]),
-  cs("los-angeles", "heat-pump-installation", "Heat pump installation in Los Angeles", "Heat Pump Installation in Los Angeles, CA | Free Quotes",
+  cs("los-angeles", "heat-pump-installation", "Heat pump installation in Los Angeles", "Heat Pump Installation in Los Angeles, CA | Written Quotes",
     "Heat pumps for Los Angeles homes: replacing wall and floor furnaces, adding cooling in the Valley and eastside neighborhoods, LADWP and LADBS permits.",
     "Many Los Angeles homes in Silver Lake, Echo Park, Highland Park and Mid-City still have old wall or floor furnaces and no air conditioning. A heat pump replaces the furnace with efficient heating and adds cooling for hot summer days.",
     [

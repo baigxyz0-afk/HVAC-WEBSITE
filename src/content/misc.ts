@@ -2,10 +2,10 @@ import type { Faq, LandingPage, Review } from "./types";
 
 // Content dates for sitemap lastmod. Never the build time.
 export const dates = {
-  site: "2026-09-28",
-  services: "2026-09-28",
-  locations: "2026-09-28",
-  guides: "2026-09-28",
+  site: "2026-12-30",
+  services: "2026-12-30",
+  locations: "2026-12-30",
+  guides: "2026-12-30",
   legal: "2026-11-06",
 };
 
@@ -16,6 +16,7 @@ export const redirects: { source: string; destination: string; permanent: boolea
   { source: "/services/", destination: "/hvac-services/", permanent: true },
   { source: "/service-areas/", destination: "/locations/", permanent: true },
   { source: "/blog/", destination: "/resources/", permanent: true },
+  { source: "/hvac-services/duct-sealing/duct-cleaning/", destination: "/hvac-services/duct-cleaning/", permanent: true },
 ];
 
 export const generalFaqs: Faq[] = [

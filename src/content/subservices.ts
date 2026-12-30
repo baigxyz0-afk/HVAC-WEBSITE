@@ -203,52 +203,6 @@ export const subservices: Subservice[] = [
     related: [],
     updated: U,
   },
-  {
-    slug: "duct-cleaning",
-    parent: "duct-sealing",
-    name: "Air Duct Cleaning",
-    status: "PUBLISHED",
-    seoTitle: "Air Duct Cleaning: When It Helps & What It Costs",
-    metaDescription: "When air duct cleaning is worth it, when it isn't, how a proper cleaning is done, and how it differs from duct sealing.",
-    h1: "Air duct cleaning",
-    answer:
-      "Duct cleaning removes dust and debris from supply and return ducts using negative-pressure vacuums and agitation tools. It's worth doing after renovation, pest problems, visible mold or heavy debris, but it isn't a routine yearly need. It's different from duct sealing, which fixes leaks.",
-    sections: [
-      {
-        heading: "When cleaning makes sense",
-        body: ["Duct cleaning is most useful when there's a specific reason, rather than as routine maintenance."],
-        list: [
-          "After remodeling or drywall work that put dust into the system.",
-          "After rodent or insect infestations in the ductwork.",
-          "When visible mold growth is present (the moisture source must also be fixed).",
-          "When registers puff visible dust or debris when the system starts.",
-          "When moving into a home with an unknown maintenance history.",
-        ],
-      },
-      {
-        heading: "What a proper cleaning includes",
-        body: [
-          "A thorough cleaning puts the duct system under negative pressure with a powerful vacuum while brushes or air whips loosen debris from the inside of each run. The blower, coil and drain pan should also be inspected and cleaned, because cleaning ducts while leaving a dirty blower simply re-contaminates them.",
-        ],
-      },
-      {
-        heading: "Cleaning versus sealing",
-        body: [
-          "Cleaning removes what's inside the ducts; sealing fixes leaks in the duct walls and joints. Leaky return ducts in attics and crawlspaces pull in dust and insulation, so sealing them often reduces the dust problem that led people to consider cleaning in the first place.",
-        ],
-      },
-    ],
-    signs: ["Visible dust blowing from registers", "Debris or pest droppings in ducts", "Recent renovation or drywall work", "Musty smell when the system runs", "Dust returns quickly after cleaning"],
-    costFactors: ["Number of supply and return runs", "Accessibility of ducts", "Cleaning the blower and coil at the same time", "Remediation if mold or pests are present"],
-    safety: "Be cautious of very low-priced 'whole house' duct cleaning offers, which may be a quick vacuum of registers rather than a full cleaning.",
-    faqs: [
-      { q: "How often should air ducts be cleaned?", a: "Only when there's a reason, such as renovation dust, pests, mold or visible debris. Many homes never need it." },
-      { q: "Does duct cleaning lower energy bills?", a: "Not much on its own. Sealing leaky ducts usually has a bigger effect on bills and comfort." },
-      { q: "Will duct cleaning help my allergies?", a: "It can help if ducts are heavily contaminated, but a better filter and sealed returns usually matter more." },
-    ],
-    related: [],
-    updated: U,
-  },
 ];
 
 export const publishedSubservices = subservices.filter((s) => s.status === "PUBLISHED");
