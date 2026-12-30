@@ -21,7 +21,7 @@ import { beforeAfter } from "@/content/beforeAfter";
 
 const title = "24/7 HVAC, AC & Furnace Repair Near You | Licensed Local Pros";
 const description =
-  "Need fast HVAC repair near you? Connect with licensed heating & cooling technicians for same-day AC repair, furnace replacement & heat pumps nationwide.";
+  "Need HVAC repair near you? Connect with an independent, licensed heating & cooling contractor for AC repair, furnace replacement & heat pumps. Same-day service when a technician is available.";
 
 export const metadata = pageMeta({ title, description, path: "/" });
 
@@ -39,7 +39,7 @@ export default function Home() {
             Desert heat, Gulf Coast humidity, Northern cold and mountain altitude all change what a home needs from its heating and cooling. {BRAND_PROMISE}
           </p>
         }
-        facts={[availability, "Same-Day Dispatch & 24/7 Emergency Calls", "Licensed & Insured Local Contractors", "Upfront Written Quotes"]}
+        facts={[availability, "Independent local contractors", "Written quote before work begins", "Referral service — no obligation"]}
         photo={photos.skyline}
       />
 
