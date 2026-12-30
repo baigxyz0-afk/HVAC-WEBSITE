@@ -45,10 +45,10 @@ export default function LocationsHub() {
         lead={
           <p>
             We connect homeowners with independent, licensed HVAC contractors across the United States. Each state guide covers the local climate, the heating
-            systems homes there usually rely on and the problems contractors see most. Check your ZIP code to confirm coverage at your address.
+            systems homes there usually rely on and the problems contractors see most. The city and ZIP counts come from our contractor network coverage data; not every covered city has its own page here. Check your ZIP code to confirm coverage at your address.
           </p>
         }
-        facts={[`${states.length} state and D.C. guides`, `${directoryTotal.toLocaleString()} popular cities listed`, `Network coverage in ${totalZips.toLocaleString()} ZIP codes`]}
+        facts={[`${states.length} state and D.C. guides`, `${directoryTotal.toLocaleString()} covered cities listed on state pages`, `Contractor network coverage data: ${totalZips.toLocaleString()} ZIP codes`]}
         aside={
           <div className="rounded-2xl bg-ink-soft p-6 ring-1 ring-white/10">
             <ZipChecker dark />
