@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site, availability } from "@/content/site";
 import { routes } from "@/lib/routes";
 import { PhoneLink } from "./PhoneLink";
+import { LeadSmartFormButton } from "./LeadSmartForm";
 
 export function CtaBand({ title = "Talk to a licensed HVAC pro today", service }: { title?: string; service?: string }) {
   return (
@@ -13,6 +14,7 @@ export function CtaBand({ title = "Talk to a licensed HVAC pro today", service }
         </div>
         <div className="flex flex-wrap gap-3">
           <PhoneLink phone={site.phone} e164={site.phoneE164} location="cta_band" label={`Call ${site.phone}`} />
+          <LeadSmartFormButton className="btn btn-primary" />
           <Link href={routes.request({ service })} className="btn btn-ghost-light">
             Request service
           </Link>
