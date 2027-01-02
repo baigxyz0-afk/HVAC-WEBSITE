@@ -3,6 +3,7 @@ import { site, availability } from "@/content/site";
 import { routes } from "@/lib/routes";
 import { Logo } from "../Logo";
 import { PhoneLink } from "../PhoneLink";
+import { LeadSmartFormButton } from "../LeadSmartForm";
 import { HeaderShell } from "./HeaderShell";
 import { MegaMenu, NavLink } from "./MegaMenu";
 import { MobileNav } from "./MobileNav";
@@ -60,9 +61,7 @@ export function Header() {
             <span className="block text-xs text-muted">Call for HVAC help</span>
             <PhoneLink phone={site.phone} e164={site.phoneE164} location="header" className="font-serif text-lg font-semibold whitespace-nowrap text-ink hover:text-teal-deep xl:text-xl" icon={false} />
           </div>
-          <Link href={routes.request()} className="btn btn-primary hidden md:inline-flex">
-            Request service
-          </Link>
+          <LeadSmartFormButton className="btn btn-primary hidden md:inline-flex" />
           <MobileNav services={services} locations={locations} company={companyLinks} phone={site.phone} e164={site.phoneE164} />
         </div>
       </HeaderShell>
