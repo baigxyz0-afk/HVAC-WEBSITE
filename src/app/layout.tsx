@@ -6,6 +6,7 @@ import { site } from "@/content/site";
 import { siteGraph, graph } from "@/lib/schema";
 import { JsonLd } from "@/components/ui";
 import { Tracking } from "@/components/Tracking";
+import { LeadSmartHeadCode } from "@/components/LeadSmartForm";
 
 const fraunces = Fraunces({ subsets: ["latin"], weight: ["500", "600", "700"], display: "swap", variable: "--font-fraunces" });
 const publicSans = Public_Sans({ subsets: ["latin"], display: "swap", variable: "--font-public-sans" });
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-US" className={`${fraunces.variable} ${publicSans.variable}`}>
       <body>
+        <LeadSmartHeadCode />
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5533075534973171"
